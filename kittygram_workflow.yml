@@ -82,16 +82,16 @@ jobs:
         with:
           context: ./backend/
           push: true
-          tags: vlaskin2007-commits/kittygram_backend:latest
+          tags: vlaskkk/kittygram_backend:latest
       - name: Push frontend
         uses: docker/build-push-action@v4
         with:
           context: ./frontend/
           push: true
-          tags: vlaskin2007-commits/kittygram_frontend:latest
+          tags: vlaskkk/kittygram_frontend:latest
       - name: Push gateway
         uses: docker/build-push-action@v4
         with:
           context: ./nginx/
           push: true
-          tags: vlaskin2007-commits/kittygram_gateway:latest
+          tags: vlaskkk/kittygram_gateway:latest
